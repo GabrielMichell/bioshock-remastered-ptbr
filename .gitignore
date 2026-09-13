@@ -1,0 +1,9 @@
+# O ZIP é asset da Release do GitHub; não entra no histórico Git.
+release/**/*.zip
+
+# Arquivos de trabalho, backups e diagnósticos ficam somente no projeto local.
+work/
+backup-original/
+logs/
+*.log
+*.dmp

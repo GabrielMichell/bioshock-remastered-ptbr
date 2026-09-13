@@ -1,0 +1,18 @@
+BioShock Remastered — remoção da tradução PT-BR
+
+Com o jogo fechado, use uma destas opções:
+
+1. Se a tradução foi instalada pelo BR Patch Hub, use Remover/Reverter
+   tradução no próprio aplicativo.
+
+2. Na instalação manual, restaure os backups originais de:
+
+   ContentBaked\pc\Localizedint.lbf
+   ContentBaked\pc\ConfigINI.IBF
+   ContentBaked\pc\BinkMovies\*_INT.srt
+
+3. O arquivo ContentBaked\pc\BinkMovies\Planesequence_INT.srt foi criado
+   pela tradução quando não existia no jogo. Se ele não existia no seu backup,
+   remova somente esse arquivo para voltar ao estado anterior.
+
+Como alternativa, use a verificação de integridade dos arquivos pela Steam.

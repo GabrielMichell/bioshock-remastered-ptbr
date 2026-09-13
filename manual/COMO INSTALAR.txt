@@ -1,0 +1,24 @@
+BioShock Remastered — tradução PT-BR v1.0.0
+
+1. Feche o jogo e a Steam, se ela estiver atualizando os arquivos.
+2. Faça uma cópia de segurança dos arquivos originais:
+
+   ContentBaked\pc\Localizedint.lbf
+   ContentBaked\pc\ConfigINI.IBF
+   ContentBaked\pc\BinkMovies\*_INT.srt
+
+3. Extraia BioShock-Remastered-PTBR-v1.0.0.zip na pasta principal do jogo,
+   mantendo a estrutura de pastas. O resultado deve ficar em:
+
+   ContentBaked\pc\Localizedint.lbf
+   ContentBaked\pc\ConfigINI.IBF
+   ContentBaked\pc\BinkMovies\*.srt
+
+4. Na Steam, deixe o idioma do jogo em inglês.
+5. Dentro do jogo, ative Legendas de Diálogo e Legendas Artísticas nas opções.
+6. Inicie o jogo normalmente.
+
+Pasta padrão:
+C:\Program Files (x86)\Steam\steamapps\common\BioShock Remastered
+
+O BR Patch Hub faz o backup automaticamente antes de instalar a tradução.

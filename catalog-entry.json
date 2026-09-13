@@ -1,0 +1,23 @@
+{
+  "id": "bioshock-remastered-ptbr",
+  "game": "BioShock Remastered",
+  "language": "pt-BR",
+  "version": "1.0.0",
+  "packageType": "zip",
+  "description": "Tradução de fã PT-BR para a versão Steam de BioShock Remastered, com interface, menus, dicas, diários, legendas de diálogos, intro e textos exibidos ao olhar para placas e objetos interativos.",
+  "releaseUrl": "https://github.com/GabrielMichell/bioshock-remastered-ptbr/releases/tag/v1.0.0",
+  "steamAppId": "409710",
+  "folderHints": ["BioShock Remastered"],
+  "executableHints": ["BioshockHD.exe"],
+  "install": [
+    { "from": ".", "to": "game" }
+  ],
+  "assets": [
+    {
+      "role": "package",
+      "fileName": "BioShock-Remastered-PTBR-v1.0.0.zip",
+      "downloadUrl": "https://github.com/GabrielMichell/bioshock-remastered-ptbr/releases/download/v1.0.0/BioShock-Remastered-PTBR-v1.0.0.zip",
+      "sha256": "7FFBFA0C82CAB5FA68173B3C7C46407CA0ACE2C08FBEE71E08EF968B55E9ABE9"
+    }
+  ]
+}

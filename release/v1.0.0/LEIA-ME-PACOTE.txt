@@ -1,0 +1,22 @@
+BioShock Remastered — tradução PT-BR v1.0.0
+
+Pacote: BioShock-Remastered-PTBR-v1.0.0.zip
+SHA-256: 7FFBFA0C82CAB5FA68173B3C7C46407CA0ACE2C08FBEE71E08EF968B55E9ABE9
+
+CONTEÚDO
+
+O ZIP contém os dois pacotes de localização em ContentBaked\pc e os 12 SRTs
+em ContentBaked\pc\BinkMovies, incluindo Planesequence_INT.srt da intro.
+
+O arquivo está organizado para instalação direta na pasta principal do jogo.
+No BR Patch Hub, a regra é:
+from "." -> to "game"
+
+JOGO
+
+BioShock Remastered — versão PC/Steam
+Steam AppID: 409710
+Executável: Build\Final\BioshockHD.exe
+
+O pacote não inclui executável, DLL, mapa, áudio, vídeo ou arquivos completos
+do jogo. É necessária uma cópia legítima do jogo.
